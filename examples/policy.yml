@@ -1,0 +1,13 @@
+version: 1
+
+allowed_changes:
+  cells:
+    - "Report!D12:D20"
+    - "Summary!B5"
+
+rules:
+  formulas: unchanged
+  sheets: unchanged
+  merged_cells: unchanged
+  row_heights: unchanged
+  column_widths: unchanged
